@@ -1,6 +1,6 @@
 {
  "base": "EUR",
- "timestamp": 1797686263,
+ "timestamp": 1797704962,
  "source": "ecb",
  "currencies": [
   "AUD",
@@ -1226,5 +1226,5 @@
    ]
   }
  },
- "updated_iso": "2026-12-19T13:17:43Z"
+ "updated_iso": "2026-12-19T18:29:22Z"
 }
