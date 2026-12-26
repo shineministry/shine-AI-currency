@@ -2,7 +2,7 @@
  "base": "EUR",
  "docs": [
   {
-   "content": "Currency report: 1 EUR = 1.641200 AUD as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.583000 to 1.672300 AUD, trend rising, change +1.1837%.",
+   "content": "Currency report: 1 EUR = 1.641200 AUD as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.583000 to 1.672300 AUD, trend rising, change +1.1837%.",
    "meta": {
     "base": "EUR",
     "quote": "AUD",
@@ -11,7 +11,7 @@
     "high": 1.6723,
     "trend": "rising",
     "pct_change": 1.183724,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -76,8 +76,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.156174,
+    0.156174,
     0.0,
     0.0,
     0.0,
@@ -137,8 +137,8 @@
     0.0,
     0.0,
     0.0,
-    0.156174,
-    0.156174,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -402,7 +402,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 6.041800 BRL as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 5.581900 to 6.525900 BRL, trend rising, change +2.2457%.",
+   "content": "Currency report: 1 EUR = 6.041800 BRL as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 5.581900 to 6.525900 BRL, trend rising, change +2.2457%.",
    "meta": {
     "base": "EUR",
     "quote": "BRL",
@@ -411,7 +411,7 @@
     "high": 6.5259,
     "trend": "rising",
     "pct_change": 2.245689,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -476,8 +476,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.169031,
+    0.169031,
     0.0,
     0.0,
     0.0,
@@ -537,8 +537,8 @@
     0.0,
     0.0,
     0.0,
-    0.169031,
-    0.169031,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -802,7 +802,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 1.536200 CAD as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.534500 to 1.612700 CAD, trend falling, change -4.7436%.",
+   "content": "Currency report: 1 EUR = 1.536200 CAD as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.534500 to 1.612700 CAD, trend falling, change -4.7436%.",
    "meta": {
     "base": "EUR",
     "quote": "CAD",
@@ -811,7 +811,7 @@
     "high": 1.6127,
     "trend": "falling",
     "pct_change": -4.743598,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -876,8 +876,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.156174,
+    0.156174,
     0.0,
     0.0,
     0.0,
@@ -937,8 +937,8 @@
     0.0,
     0.0,
     0.0,
-    0.156174,
-    0.156174,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -1202,7 +1202,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 0.924900 CHF as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 0.908500 to 0.947800 CHF, trend falling, change -2.0752%.",
+   "content": "Currency report: 1 EUR = 0.924900 CHF as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 0.908500 to 0.947800 CHF, trend falling, change -2.0752%.",
    "meta": {
     "base": "EUR",
     "quote": "CHF",
@@ -1211,7 +1211,7 @@
     "high": 0.9478,
     "trend": "falling",
     "pct_change": -2.075172,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -1276,8 +1276,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.149071,
+    0.149071,
     0.0,
     0.0,
     0.0,
@@ -1337,8 +1337,8 @@
     0.0,
     0.0,
     0.149071,
-    0.149071,
-    0.149071,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -1602,7 +1602,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 7.143300 CNY as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 7.143300 to 7.655100 CNY, trend falling, change -6.6857%.",
+   "content": "Currency report: 1 EUR = 7.143300 CNY as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 7.143300 to 7.655100 CNY, trend falling, change -6.6857%.",
    "meta": {
     "base": "EUR",
     "quote": "CNY",
@@ -1611,7 +1611,7 @@
     "high": 7.6551,
     "trend": "falling",
     "pct_change": -6.685739,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -1676,8 +1676,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.156174,
+    0.156174,
     0.0,
     0.0,
     0.0,
@@ -1737,8 +1737,8 @@
     0.0,
     0.0,
     0.0,
-    0.156174,
-    0.156174,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2002,7 +2002,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 24.493000 CZK as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 24.260000 to 24.519000 CZK, trend rising, change +0.6079%.",
+   "content": "Currency report: 1 EUR = 24.493000 CZK as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 24.260000 to 24.519000 CZK, trend rising, change +0.6079%.",
    "meta": {
     "base": "EUR",
     "quote": "CZK",
@@ -2011,7 +2011,7 @@
     "high": 24.519,
     "trend": "rising",
     "pct_change": 0.607928,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -2076,8 +2076,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.144338,
+    0.144338,
     0.0,
     0.0,
     0.0,
@@ -2137,8 +2137,8 @@
     0.0,
     0.0,
     0.0,
-    0.144338,
-    0.144338,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2402,7 +2402,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 7.474800 DKK as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 7.473100 to 7.475800 DKK, trend falling, change -0.0094%.",
+   "content": "Currency report: 1 EUR = 7.474800 DKK as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 7.473100 to 7.475800 DKK, trend falling, change -0.0094%.",
    "meta": {
     "base": "EUR",
     "quote": "DKK",
@@ -2411,7 +2411,7 @@
     "high": 7.4758,
     "trend": "falling",
     "pct_change": -0.009364,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -2476,8 +2476,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.160128,
+    0.160128,
     0.0,
     0.0,
     0.0,
@@ -2537,8 +2537,8 @@
     0.0,
     0.0,
     0.0,
-    0.160128,
-    0.160128,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2802,7 +2802,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 0.837180 GBP as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 0.832900 to 0.860450 GBP, trend falling, change -2.7044%.",
+   "content": "Currency report: 1 EUR = 0.837180 GBP as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 0.832900 to 0.860450 GBP, trend falling, change -2.7044%.",
    "meta": {
     "base": "EUR",
     "quote": "GBP",
@@ -2811,7 +2811,7 @@
     "high": 0.86045,
     "trend": "falling",
     "pct_change": -2.704399,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -2876,8 +2876,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.160128,
+    0.160128,
     0.0,
     0.0,
     0.0,
@@ -2937,8 +2937,8 @@
     0.0,
     0.0,
     0.0,
-    0.160128,
-    0.160128,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3202,7 +3202,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 8.382500 HKD as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 8.368500 to 8.944500 HKD, trend falling, change -6.2832%.",
+   "content": "Currency report: 1 EUR = 8.382500 HKD as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 8.368500 to 8.944500 HKD, trend falling, change -6.2832%.",
    "meta": {
     "base": "EUR",
     "quote": "HKD",
@@ -3211,7 +3211,7 @@
     "high": 8.9445,
     "trend": "falling",
     "pct_change": -6.283191,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -3276,8 +3276,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.169031,
+    0.169031,
     0.0,
     0.0,
     0.0,
@@ -3337,8 +3337,8 @@
     0.0,
     0.0,
     0.0,
-    0.169031,
-    0.169031,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3602,7 +3602,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 365.580000 HUF as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 362.980000 to 373.550000 HUF, trend rising, change +0.0821%.",
+   "content": "Currency report: 1 EUR = 365.580000 HUF as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 362.980000 to 373.550000 HUF, trend rising, change +0.0821%.",
    "meta": {
     "base": "EUR",
     "quote": "HUF",
@@ -3611,7 +3611,7 @@
     "high": 373.55,
     "trend": "rising",
     "pct_change": 0.082129,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -3676,8 +3676,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.154303,
+    0.154303,
     0.0,
     0.0,
     0.0,
@@ -3737,8 +3737,8 @@
     0.0,
     0.0,
     0.0,
-    0.154303,
-    0.154303,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -4002,7 +4002,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 19709.660000 IDR as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 19674.910000 to 20453.780000 IDR, trend falling, change -3.5128%.",
+   "content": "Currency report: 1 EUR = 19709.660000 IDR as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 19674.910000 to 20453.780000 IDR, trend falling, change -3.5128%.",
    "meta": {
     "base": "EUR",
     "quote": "IDR",
@@ -4011,7 +4011,7 @@
     "high": 20453.78,
     "trend": "falling",
     "pct_change": -3.512764,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -4076,8 +4076,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.154303,
+    0.154303,
     0.0,
     0.0,
     0.0,
@@ -4137,8 +4137,8 @@
     0.0,
     0.0,
     0.0,
-    0.154303,
-    0.154303,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -4402,7 +4402,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 3.532300 ILS as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 3.400300 to 3.694800 ILS, trend rising, change +2.1073%.",
+   "content": "Currency report: 1 EUR = 3.532300 ILS as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 3.400300 to 3.694800 ILS, trend rising, change +2.1073%.",
    "meta": {
     "base": "EUR",
     "quote": "ILS",
@@ -4411,7 +4411,7 @@
     "high": 3.6948,
     "trend": "rising",
     "pct_change": 2.107302,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -4476,8 +4476,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.160128,
+    0.160128,
     0.0,
     0.0,
     0.0,
@@ -4537,8 +4537,8 @@
     0.0,
     0.0,
     0.0,
-    0.160128,
-    0.160128,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -4802,7 +4802,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 99.350500 INR as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 98.578500 to 109.260500 INR, trend falling, change -9.0701%.",
+   "content": "Currency report: 1 EUR = 99.350500 INR as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 98.578500 to 109.260500 INR, trend falling, change -9.0701%.",
    "meta": {
     "base": "EUR",
     "quote": "INR",
@@ -4811,7 +4811,7 @@
     "high": 109.2605,
     "trend": "falling",
     "pct_change": -9.070066,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -4876,8 +4876,8 @@
     0.0,
     -0.158114,
     0.0,
-    0.0,
-    0.0,
+    0.158114,
+    0.158114,
     0.0,
     0.0,
     0.0,
@@ -4937,8 +4937,8 @@
     0.158114,
     0.0,
     0.0,
-    0.158114,
-    0.158114,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -5202,7 +5202,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 135.800000 ISK as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 135.800000 to 137.200000 ISK, trend falling, change -0.5857%.",
+   "content": "Currency report: 1 EUR = 135.800000 ISK as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 135.800000 to 137.200000 ISK, trend falling, change -0.5857%.",
    "meta": {
     "base": "EUR",
     "quote": "ISK",
@@ -5211,7 +5211,7 @@
     "high": 137.2,
     "trend": "falling",
     "pct_change": -0.585652,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -5276,8 +5276,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.147442,
+    0.147442,
     0.0,
     -0.147442,
     0.0,
@@ -5337,8 +5337,8 @@
     0.0,
     0.0,
     0.0,
-    0.147442,
-    0.147442,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -5602,7 +5602,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 173.210000 JPY as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 172.650000 to 179.700000 JPY, trend falling, change -3.6116%.",
+   "content": "Currency report: 1 EUR = 173.210000 JPY as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 172.650000 to 179.700000 JPY, trend falling, change -3.6116%.",
    "meta": {
     "base": "EUR",
     "quote": "JPY",
@@ -5611,7 +5611,7 @@
     "high": 179.7,
     "trend": "falling",
     "pct_change": -3.611575,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -5676,8 +5676,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.158114,
+    0.158114,
     0.0,
     0.0,
     0.0,
@@ -5737,8 +5737,8 @@
     0.0,
     0.0,
     0.0,
-    0.158114,
-    0.158114,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -6002,7 +6002,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 1427.520000 KRW as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1425.310000 to 1545.160000 KRW, trend falling, change -7.6135%.",
+   "content": "Currency report: 1 EUR = 1427.520000 KRW as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1425.310000 to 1545.160000 KRW, trend falling, change -7.6135%.",
    "meta": {
     "base": "EUR",
     "quote": "KRW",
@@ -6011,7 +6011,7 @@
     "high": 1545.16,
     "trend": "falling",
     "pct_change": -7.613451,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -6076,8 +6076,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.154303,
+    0.154303,
     0.0,
     0.0,
     0.0,
@@ -6137,8 +6137,8 @@
     0.0,
     0.0,
     0.0,
-    0.154303,
-    0.154303,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -6402,7 +6402,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 21.322000 MXN as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 20.148600 to 21.589300 MXN, trend rising, change +5.6507%.",
+   "content": "Currency report: 1 EUR = 21.322000 MXN as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 20.148600 to 21.589300 MXN, trend rising, change +5.6507%.",
    "meta": {
     "base": "EUR",
     "quote": "MXN",
@@ -6411,7 +6411,7 @@
     "high": 21.5893,
     "trend": "rising",
     "pct_change": 5.650692,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -6476,8 +6476,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.150756,
+    0.150756,
     0.0,
     0.0,
     0.0,
@@ -6537,8 +6537,8 @@
     0.0,
     0.0,
     0.0,
-    0.150756,
-    0.150756,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -6802,7 +6802,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 4.448100 MYR as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 4.448100 to 4.645600 MYR, trend falling, change -4.2513%.",
+   "content": "Currency report: 1 EUR = 4.448100 MYR as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 4.448100 to 4.645600 MYR, trend falling, change -4.2513%.",
    "meta": {
     "base": "EUR",
     "quote": "MYR",
@@ -6811,7 +6811,7 @@
     "high": 4.6456,
     "trend": "falling",
     "pct_change": -4.251335,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -6876,8 +6876,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.156174,
+    0.156174,
     0.0,
     0.0,
     0.0,
@@ -6937,8 +6937,8 @@
     0.0,
     0.0,
     0.0,
-    0.156174,
-    0.156174,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -7202,7 +7202,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 10.664000 NOK as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 10.312000 to 10.901500 NOK, trend falling, change -1.6236%.",
+   "content": "Currency report: 1 EUR = 10.664000 NOK as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 10.312000 to 10.901500 NOK, trend falling, change -1.6236%.",
    "meta": {
     "base": "EUR",
     "quote": "NOK",
@@ -7211,7 +7211,7 @@
     "high": 10.9015,
     "trend": "falling",
     "pct_change": -1.623616,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -7276,8 +7276,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.144338,
+    0.144338,
     0.0,
     0.0,
     0.0,
@@ -7337,8 +7337,8 @@
     0.0,
     0.0,
     0.144338,
-    0.144338,
-    0.144338,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -7602,7 +7602,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 1.985500 NZD as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.955200 to 2.014100 NZD, trend falling, change -1.2582%.",
+   "content": "Currency report: 1 EUR = 1.985500 NZD as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.955200 to 2.014100 NZD, trend falling, change -1.2582%.",
    "meta": {
     "base": "EUR",
     "quote": "NZD",
@@ -7611,7 +7611,7 @@
     "high": 2.0141,
     "trend": "falling",
     "pct_change": -1.258206,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -7676,8 +7676,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.160128,
+    0.160128,
     0.0,
     0.0,
     0.0,
@@ -7737,8 +7737,8 @@
     0.0,
     0.0,
     0.0,
-    0.160128,
-    0.160128,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -8002,7 +8002,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 68.560000 PHP as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 68.544000 to 71.578000 PHP, trend falling, change -3.7673%.",
+   "content": "Currency report: 1 EUR = 68.560000 PHP as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 68.544000 to 71.578000 PHP, trend falling, change -3.7673%.",
    "meta": {
     "base": "EUR",
     "quote": "PHP",
@@ -8011,7 +8011,7 @@
     "high": 71.578,
     "trend": "falling",
     "pct_change": -3.767335,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -8076,8 +8076,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.147442,
+    0.147442,
     0.0,
     0.0,
     0.0,
@@ -8137,8 +8137,8 @@
     0.0,
     0.0,
     0.0,
-    0.147442,
-    0.147442,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -8402,7 +8402,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 4.424300 PLN as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 4.363500 to 4.483800 PLN, trend rising, change +1.2009%.",
+   "content": "Currency report: 1 EUR = 4.424300 PLN as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 4.363500 to 4.483800 PLN, trend rising, change +1.2009%.",
    "meta": {
     "base": "EUR",
     "quote": "PLN",
@@ -8411,7 +8411,7 @@
     "high": 4.4838,
     "trend": "rising",
     "pct_change": 1.200878,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -8476,8 +8476,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.160128,
+    0.160128,
     0.0,
     0.0,
     0.0,
@@ -8537,8 +8537,8 @@
     0.0,
     0.0,
     0.0,
-    0.160128,
-    0.160128,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -8802,7 +8802,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 5.348900 RON as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 5.276500 to 5.352800 RON, trend rising, change +1.3721%.",
+   "content": "Currency report: 1 EUR = 5.348900 RON as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 5.276500 to 5.352800 RON, trend rising, change +1.3721%.",
    "meta": {
     "base": "EUR",
     "quote": "RON",
@@ -8811,7 +8811,7 @@
     "high": 5.3528,
     "trend": "rising",
     "pct_change": 1.372122,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -8876,8 +8876,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.164399,
+    0.164399,
     0.0,
     0.0,
     0.0,
@@ -8937,8 +8937,8 @@
     0.0,
     0.0,
     0.0,
-    0.164399,
-    0.164399,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -9202,7 +9202,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 11.238000 SEK as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 10.947500 to 11.368500 SEK, trend falling, change -0.4606%.",
+   "content": "Currency report: 1 EUR = 11.238000 SEK as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 10.947500 to 11.368500 SEK, trend falling, change -0.4606%.",
    "meta": {
     "base": "EUR",
     "quote": "SEK",
@@ -9211,7 +9211,7 @@
     "high": 11.3685,
     "trend": "falling",
     "pct_change": -0.460585,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -9276,8 +9276,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.150756,
+    0.150756,
     0.0,
     0.0,
     0.0,
@@ -9337,8 +9337,8 @@
     0.0,
     0.0,
     0.0,
-    0.150756,
-    0.150756,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -9602,7 +9602,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 1.389400 SGD as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.389400 to 1.456300 SGD, trend falling, change -4.5938%.",
+   "content": "Currency report: 1 EUR = 1.389400 SGD as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.389400 to 1.456300 SGD, trend falling, change -4.5938%.",
    "meta": {
     "base": "EUR",
     "quote": "SGD",
@@ -9611,7 +9611,7 @@
     "high": 1.4563,
     "trend": "falling",
     "pct_change": -4.593834,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -9676,8 +9676,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.156174,
+    0.156174,
     0.0,
     0.0,
     0.0,
@@ -9737,8 +9737,8 @@
     0.0,
     0.0,
     0.0,
-    0.156174,
-    0.156174,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10002,7 +10002,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 36.267000 THB as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 36.267000 to 38.196000 THB, trend falling, change -4.6183%.",
+   "content": "Currency report: 1 EUR = 36.267000 THB as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 36.267000 to 38.196000 THB, trend falling, change -4.6183%.",
    "meta": {
     "base": "EUR",
     "quote": "THB",
@@ -10011,7 +10011,7 @@
     "high": 38.196,
     "trend": "falling",
     "pct_change": -4.618257,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -10076,8 +10076,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.150756,
+    0.150756,
     0.0,
     0.0,
     0.0,
@@ -10137,8 +10137,8 @@
     0.0,
     0.0,
     0.0,
-    0.150756,
-    0.150756,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10402,7 +10402,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 55.190500 TRY as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 54.892900 to 56.359800 TRY, trend falling, change -1.0879%.",
+   "content": "Currency report: 1 EUR = 55.190500 TRY as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 54.892900 to 56.359800 TRY, trend falling, change -1.0879%.",
    "meta": {
     "base": "EUR",
     "quote": "TRY",
@@ -10411,7 +10411,7 @@
     "high": 56.3598,
     "trend": "falling",
     "pct_change": -1.087862,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -10476,8 +10476,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.150756,
+    0.150756,
     0.0,
     0.0,
     0.0,
@@ -10537,8 +10537,8 @@
     0.0,
     0.0,
     0.0,
-    0.150756,
-    0.150756,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10802,7 +10802,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 1.069500 USD as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.067800 to 1.140300 USD, trend falling, change -6.2089%.",
+   "content": "Currency report: 1 EUR = 1.069500 USD as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 1.067800 to 1.140300 USD, trend falling, change -6.2089%.",
    "meta": {
     "base": "EUR",
     "quote": "USD",
@@ -10811,7 +10811,7 @@
     "high": 1.1403,
     "trend": "falling",
     "pct_change": -6.208892,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -10876,8 +10876,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.160128,
+    0.160128,
     0.0,
     0.0,
     0.0,
@@ -10937,8 +10937,8 @@
     0.0,
     0.0,
     0.0,
-    0.160128,
-    0.160128,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -11202,7 +11202,7 @@
    ]
   },
   {
-   "content": "Currency report: 1 EUR = 18.984100 ZAR as of 2026-12-26 06:01 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 18.386100 to 19.351400 ZAR, trend rising, change +2.1760%.",
+   "content": "Currency report: 1 EUR = 18.984100 ZAR as of 2026-12-26 13:16 UTC (source ecb). Over the last 91 recorded observations (90d window) the rate ranged from 18.386100 to 19.351400 ZAR, trend rising, change +2.1760%.",
    "meta": {
     "base": "EUR",
     "quote": "ZAR",
@@ -11211,7 +11211,7 @@
     "high": 19.3514,
     "trend": "rising",
     "pct_change": 2.176019,
-    "timestamp": 1798264875,
+    "timestamp": 1798290960,
     "source": "ecb"
    },
    "embedding": [
@@ -11276,8 +11276,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
+    0.150756,
+    0.150756,
     0.150756,
     0.0,
     0.0,
@@ -11337,8 +11337,8 @@
     0.0,
     0.0,
     0.0,
-    0.150756,
-    0.150756,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
